@@ -1,5 +1,4 @@
 export const desiredCourseOptions = [
-  "MBBS",
   "MBA",
   "MS",
   "MSc",
@@ -7,28 +6,28 @@ export const desiredCourseOptions = [
 ] as const;
 
 export const countryIntakeOptions = {
-  "United Kingdom": ["March", "May", "July", "September", "November", "January 2027"],
-  "Ireland": ["September", "January 2027"],
-  "United States of America": [
+  "United Kingdom (UK)": ["March", "May", "July", "September", "November", "January"],
+  "Ireland (IE)": ["September", "January"],
+  "United States of America (USA)": [
     "May",
     "July",
     "Fall - August",
     "Fall - September",
     "October",
-    "January 2027"
+    "January"
   ],
-  "Canada": ["May", "September", "January 2027"],
-  "United Arab Emirates": ["January 2027", "March 2027", "February 2027", "May", "September"],
-  "Germany": ["January 2027", "March 2027", "May", "September", "October", "November"],
-  "France": ["January 2027", "March 2027", "May", "September", "October"],
-  "New Zealand": ["April", "May", "July", "September", "October", "January 2027"],
-  "Netherlands": ["May", "September", "October", "January 2027", "February 2027"],
-  "Finland": ["August", "September", "January 2027"],
-  "Singapore": ["May", "July", "September", "November", "January 2027"],
-  "Australia": ["July", "September", "November", "January 2027"]
+  "Canada (CA)": ["May", "September", "January"],
+  "United Arab Emirates (UAE)": ["January", "March", "February", "May", "September"],
+  "Germany (DE)": ["January", "March", "May", "September", "October", "November"],
+  "France (FR)": ["January", "March", "May", "September", "October"],
+  "New Zealand (NZ)": ["April", "May", "July", "September", "October", "January"],
+  "Netherlands (NL)": ["May", "September", "October", "January", "February"],
+  "Finland (FI)": ["August", "September", "January"],
+  "Singapore (SG)": ["May", "July", "September", "November", "January"],
+  "Australia (AU)": ["July", "September", "November", "January"]
 } as const;
 
-export const preferredCountryOptions = Object.keys(countryIntakeOptions);
+export const preferredCountryOptions = [...Object.keys(countryIntakeOptions), "Others"];
 
 export const domesticPreferredCityOptions = [
   "Bangalore",

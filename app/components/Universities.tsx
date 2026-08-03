@@ -11,6 +11,10 @@ const universityData = {
     { name: "University of Bristol", domain: "bristol.ac.uk", logo: "University_of_Bristol.webp" },
     { name: "University of Surrey", domain: "surrey.ac.uk", logo: "University_of_Surrey.webp" },
     { name: "University of Leicester", domain: "appollouniversity.edu.in", logo: "Leicester.webp" },
+    {name:"Coventry University", domain:"coventry.ac.uk", logo:"Coventry_University.webp"},
+    {name:'University of Glasgow', domain:'glasgow.ac.uk', logo:'University_of_Glasgow.webp'},
+    {name:'University of East London', domain:'uel.ac.uk', logo:'University_of_East_London.webp'},
+    {name:'University of Greenwich', domain:'gre.ac.uk', logo:'University_of_Greenwich.webp'},
   ],
   Canada: [
     { name: "University of Victoria", domain: "uvic.ca", logo: "University_of_Victoria.webp" },
@@ -18,6 +22,9 @@ const universityData = {
     { name: "University of Manitoba", domain: "umanitoba.ca", logo: "University_of_Manitoba.webp" },
     { name: "Wilfrid Laurier University", domain: "wlu.ca", logo: "Wilfrid_Laurier_University.jpg" },
     { name: "Thompson Rivers University", domain: "tru.ca", logo: "Thompson_Rivers_University.webp" },
+    {name:'University of Ottawa', domain:'uottawa.ca', logo:'University_of_Ottawa.webp'},
+    {name:'University of Northern British Columbia - UNBC', domain:'unbc.ca', logo:'University_of_Northern_British_Columbia.webp'},
+    {name:"Lakehead University - Thunder Bay Campus", domain:"lakeheadu.ca", logo:"Lakehead_University.webp"},
   ],
   Ireland: [
     { name: "Trinity College Dublin", domain: "tcd.ie", logo: "Trinity_College.webp" },
@@ -26,6 +33,8 @@ const universityData = {
     { name: "University of Limerick", domain: "ul.ie", logo: "Univercity_Limerick.webp" },
     { name: "University College Cork", domain: "ucc.ie", logo: "University_college_Cork.webp" },
     { name: "Dublin City University", domain: "dublincityuniversity.ie", logo: "Dublin_City_University.png" },
+    {name:'TUS: Midlands Midwest (Athlone)', domain:'tus.ie', logo:'TUS_Midlands_Midwest.webp'},
+    {name:'Technological University Dublin', domain:'tudublin.ie', logo:'Technological_University_Dublin.webp'},
   ],
   Australia: [
     { name: "University of New South Wales, Sydney", domain: "unsw.edu.au", logo: "University_of_New_South_Wales_Sydney.webp" },
@@ -41,6 +50,10 @@ const universityData = {
     { name: "University of Central Florida", domain: "ucf.edu", logo: "University_of_Central_Florida.webp" },
     { name: "Virginia Commonwealth University", domain: "vcu.edu", logo: "Virginia_Commonwealth_University.jpg" },
     { name: "University of Maryland Baltimore County", domain: "umbc.edu", logo: "UMBC.png" },
+    {name:"California State University, San Bernardino", domain:"csusb.edu", logo:"California_State_University_San_Bernardino.webp"},
+    {name:'INTO- Hofstra University', domain:'hofstra.edu', logo:'Hofstra_University.webp'},
+    {name:'University of North Florida', domain:'unf.edu', logo:'University_of_North_Florida.webp'},
+
   ],
   France: [
     { name: "KEDGE Business School", domain: "kedge.edu", logo: "KEDGE_Business_School.webp" },
@@ -48,12 +61,24 @@ const universityData = {
     { name: "Skema Business School", domain: "skema.edu", logo: "Skema_Business_School_Paris.jpg" },
     { name: "Burgundy School of Business", domain: "bsb-education.com", logo: "Burgundy_School_of_Business.jpg" },
     { name: "MBA ESG, Paris", domain: "mba-esg.com", logo: "MBA_ESG.png" },
+    {name:'Toulouse Business School, France', domain:'tbs-education.com', logo:'Toulouse_Business_School.webp'},
+    {name:'ISC Paris Business School, France', domain:'iscparis.com', logo:'ISC_Paris_Business_School.webp'},
+    {name:'EM Normandie Business School, France', domain:'em-normandie.com', logo:'EM_Normandie_Business_School.webp'},
   ],
  
   Germany: [
     { name: "GISMA University of Applied Sciences", domain: "gisma.com", logo: "GISMA_University.webp" },
     { name: "University of Europe for Applied Sciences", domain: "ue-germany.com", logo: "University_of_Europe_for_Applied_Sciences.jpg" },
     { name: "Fresenius University of Applied Sciences", domain: "hs-fresenius.com", logo: "Fresenius_University_of_Applied_Sciences.jpg" },
+    {name:' Berlin School of Business and Innovation', domain:'bsbi.edu', logo:'BSBI.webp'},
+    {name:'STEINBEIS UNIVERSITY BERLIN', domain:'steinbeis-sibe.de', logo:'STEINBEIS_UNIVERSITY_BERLIN.webp'},
+    {name:'SCHILLER INTERNATIONAL UNIVERSITY – HEIDELBERG CAMPUS', domain:'schiller.edu', logo:'SCHILLER_INTERNATIONAL_UNIVERSITY.webp'},
+    {name:'EDIA DESIGN UNIVERSITY OF APPLIED SCIENCES', domain:'edia-university.com', logo:'EDIA_DESIGN_UNIVERSITY_OF_APPLIED_SCIENCES.webp'},
+    {name:'SRH UNIVERSITY – HAMM CAMPUS', domain:'srh.de', logo:'SRH_UNIVERSITY.webp'},
+
+
+
+
   ],
 };
 

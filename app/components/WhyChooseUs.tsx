@@ -100,12 +100,12 @@ const WhyChooseUs = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 mb-6">
           <div className="lg:col-span-4 space-y-4">
             <div className="rounded-[1.75rem] bg-gradient-to-b from-[#1b2a68] to-[#111f5a] px-8 py-9 text-center text-white">
-              <p className="text-6xl font-medium leading-none">1000+</p>
+              <p className="text-6xl font-medium leading-none">1500+</p>
               <p className="mt-3 text-2xl font-semibold">University tie-ups</p>
               <p className="mt-1 text-lg text-white/85">supporting you all the way</p>
             </div>
             <div className="rounded-[1.75rem] bg-[#ecd5af] px-8 py-9 text-center text-[#6a4a1f]">
-              <p className="text-6xl font-medium leading-none">7500+</p>
+              <p className="text-6xl font-medium leading-none">10500+</p>
               <p className="mt-3 text-2xl font-semibold">Students enrolled</p>
               <p className="mt-1 text-lg text-[#6a4a1f]/85">into their dream universities</p>
             </div>
